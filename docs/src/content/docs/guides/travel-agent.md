@@ -67,9 +67,9 @@ The template provides advanced parameterization and configuration options:
   bing_tool:
     kind: bing_search
     description: Use this tool to get up-to-date information such as weather forecasts, travel advisories, local events, business hours, and transportation options.
-    connection: {{ bing_travel_connection }}
+    connection: { { bing_travel_connection } }
     configurations:
-      - name: {{ bing_instance }}
+      - name: { { bing_instance } }
         market: en-US
         setLang: en
   ```
@@ -80,7 +80,7 @@ The template provides advanced parameterization and configuration options:
   tripadvisor_tool:
     kind: openapi
     description: Use this tool to get travel information from TripAdvisor.
-    connection: {{ tripadvisor_connection }}
+    connection: { { tripadvisor_connection } }
     specification: ./tripadvisor.openapi.json
   ```
 
@@ -99,7 +99,7 @@ parameters:
       x-attributes:
         kind: model
     required: true
-    
+
   bing_travel_connection:
     schema:
       type: string
@@ -107,7 +107,7 @@ parameters:
         kind: connection
     description: The name of the Bing connection to use for travel queries.
     required: true
-    
+
   tripadvisor_connection:
     schema:
       type: string
@@ -208,4 +208,4 @@ The manifest template approach enables:
 
 ---
 
-[← Back to Guides](/guides/)
+[← Back to Guides](../)

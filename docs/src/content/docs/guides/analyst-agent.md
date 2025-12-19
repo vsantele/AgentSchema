@@ -128,4 +128,4 @@ The manifest template approach allows for:
 
 ---
 
-[← Back to Guides](/guides/)
+[← Back to Guides](../)

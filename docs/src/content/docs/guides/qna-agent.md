@@ -78,12 +78,13 @@ inputs:
 **Tools:**
 
 - **CLU API Tool**: Extracts intent from user messages
+
   - `kind: openapi` - Uses OpenAPI specification
   - `connection: {{clu_connection}}` - Parameterized connection
   - `specification: ./clu.openapi.json` - API specification file
 
 - **Question Answering API Tool**: Provides answers to business questions
-  - `kind: openapi` - Uses OpenAPI specification  
+  - `kind: openapi` - Uses OpenAPI specification
   - `connection: {{cqa_connection}}` - Parameterized connection
   - `specification: ./questionanswering.openapi.json` - API specification file
 
@@ -170,4 +171,4 @@ The manifest template approach provides:
 
 ---
 
-[← Back to Guides](/guides/)
+[← Back to Guides](../)
