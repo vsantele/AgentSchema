@@ -72,12 +72,12 @@ template:
   name: "{{agent_name}}"
   displayName: "{{display_name}}"
   description: "{{agent_description}}"
-  
+
   model: "{{model_name}}"
-  
+
   instructions: |
     You are a {{agent_role}}. {{custom_instructions}}
-    
+
   tools:
     knowledge_base:
       kind: function
@@ -129,14 +129,14 @@ resources:
 
 ## Key Differences at a Glance
 
-| Aspect | AgentDefinition | AgentManifest |
-|--------|----------------|---------------|
-| **Purpose** | Direct execution | Template for creation |
-| **Values** | Concrete, fixed | Parameterized with `{{}}` |
-| **Usage** | Single-use agent | Multiple agent variations |
-| **Configuration** | Static | Dynamic at runtime |
-| **Structure** | Self-contained | Template + Parameters + Resources |
-| **Flexibility** | Limited | High |
+| Aspect            | AgentDefinition  | AgentManifest                     |
+| ----------------- | ---------------- | --------------------------------- |
+| **Purpose**       | Direct execution | Template for creation             |
+| **Values**        | Concrete, fixed  | Parameterized with `{{}}`         |
+| **Usage**         | Single-use agent | Multiple agent variations         |
+| **Configuration** | Static           | Dynamic at runtime                |
+| **Structure**     | Self-contained   | Template + Parameters + Resources |
+| **Flexibility**   | Limited          | High                              |
 
 ## When to Use Each
 
@@ -177,7 +177,7 @@ instructions: "You are a sales assistant for Acme Corp"
 
 ## Next Steps
 
-- Explore [AgentDefinition Reference](/reference/agentdefinition) for complete specification details
-- Review [AgentManifest Reference](/reference/agentmanifest) for template syntax
+- Explore [AgentDefinition Reference](../../reference/agentdefinition/) for complete specification details
+- Review [AgentManifest Reference](../../reference/agentmanifest/) for template syntax
 - Check out the [Examples Repository](https://github.com/microsoft/AgentSchema/tree/main/examples) for real-world usage patterns
-- Learn about [PromptAgent](/reference/promptagent), [ContainerAgent](/reference/containeragent), and [Workflow](/reference/workflow) types
+- Learn about [PromptAgent](../../reference/promptagent/), [ContainerAgent](../../reference/containeragent/), and [Workflow](../../reference/workflow/) types
